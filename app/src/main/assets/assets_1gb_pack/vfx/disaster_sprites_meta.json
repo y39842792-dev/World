@@ -1,0 +1,11 @@
+{
+  "atlasVersion": "2.0",
+  "particleSprites": [
+    { "id": "meteor_fireball", "frames": 48, "resolution": "1024x1024" },
+    { "id": "volcanic_plume", "frames": 64, "resolution": "1024x1024" },
+    { "id": "hurricane_vortex", "frames": 36, "resolution": "1024x1024" },
+    { "id": "solar_storm_aurora", "frames": 40, "resolution": "2048x1024" },
+    { "id": "pathogen_spread_pulse", "frames": 24, "resolution": "512x512" },
+    { "id": "radiation_crater", "frames": 1, "resolution": "2048x2048" }
+  ]
+}

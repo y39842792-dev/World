@@ -1,0 +1,18 @@
+{
+  "totalSubdivisions": 3542,
+  "layers": [
+    { "id": "topography", "resolution": "8192x4096", "streaming": true },
+    { "id": "night_lights", "resolution": "4096x2048", "dynamicDimmingByEnergyAndPop": true },
+    { "id": "climate_ash_ice", "resolution": "4096x2048", "drivenByTempAndAshIndex": true },
+    { "id": "craters_radiation", "resolution": "4096x2048", "persistentImpactLayers": true }
+  ],
+  "regionalProvinceCounts": {
+    "NORTH_AMERICA": 168,
+    "LATIN_AMERICA": 482,
+    "EUROPE": 815,
+    "MIDDLE_EAST": 312,
+    "AFRICA": 745,
+    "ASIA_PACIFIC": 890,
+    "OCEANIA": 130
+  }
+}

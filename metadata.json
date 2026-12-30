@@ -1,0 +1,6 @@
+{
+  "name": "World Order 2026",
+  "description": "Simulador geopolítico, económico y de estrategia global en tiempo real con mapamundi vectorial de 40 países, IA autónoma, eventos de crisis y guardado automático local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,69 @@
+{
+  "packId": "world_order_1gb_hd_pack",
+  "version": "2.0.0",
+  "targetTotalSizeMb": 1024,
+  "mode": "HYBRID_STREAMING_WITH_PROCEDURAL_FALLBACK",
+  "description": "Manifiesto de arquitectura para el paquete de actualización de 1 GB: mapas 8K/4K con 3,500+ provincias, audio adaptativo sin comprimir, base geopolítica histórica y sprites HD.",
+  "bundles": [
+    {
+      "id": "ultra_hd_map_layer",
+      "title": "Mapa Mundial Ultra-HD Multicapa",
+      "category": "MAPS",
+      "path": "assets_1gb_pack/maps/provinces_meta.json",
+      "estimatedSizeMb": 450,
+      "resolution": "8K/4K Topográfico",
+      "features": [
+        "3,500+ provincias y estados reales",
+        "Capa dinámica de luces nocturnas",
+        "Capa climática (hielo, desertificación, ceniza)",
+        "Shaders de cráteres de impacto y radiación"
+      ],
+      "checksum": "sha256:8k-topo-v2-manifest",
+      "fallbackActive": true
+    },
+    {
+      "id": "adaptive_audio_engine",
+      "title": "Audio Ambiental y Banda Sonora Adaptativa",
+      "category": "AUDIO",
+      "path": "assets_1gb_pack/audio/adaptive_audio_bank.json",
+      "estimatedSizeMb": 350,
+      "resolution": "PCM 48kHz / 24-bit",
+      "features": [
+        "Pistas dinámicas: PAZ, TENSIÓN, GUERRA MUNDIAL, EXTINCIÓN",
+        "SFX posicionales al hacer zoom",
+        "Sirenas, impactos de meteoros, viento ártico y bullicio urbano"
+      ],
+      "checksum": "sha256:audio-bank-v2-manifest",
+      "fallbackActive": true
+    },
+    {
+      "id": "geopolitical_history_db",
+      "title": "Base Geopolítica, Histórica y de Eventos",
+      "category": "DATABASE",
+      "path": "assets_1gb_pack/database/leaders_and_news_templates.json",
+      "estimatedSizeMb": 150,
+      "resolution": "JSON / SQLite Room",
+      "features": [
+        "195 países soberanos + 3,500 subdivisiones",
+        "Nombres de líderes, partidos y emblemas HD procedurales",
+        "10,000+ combinaciones de noticias y eventos procedurales"
+      ],
+      "checksum": "sha256:geo-db-v2-manifest",
+      "fallbackActive": true
+    },
+    {
+      "id": "disaster_vfx_sprites",
+      "title": "Sprites, Partículas y Cinemáticas",
+      "category": "VFX",
+      "path": "assets_1gb_pack/vfx/disaster_sprites_meta.json",
+      "estimatedSizeMb": 50,
+      "resolution": "HD Particle Atlases",
+      "features": [
+        "Meteoros, erupciones, huracanes, tormentas solares",
+        "Propagación de patógenos y ondas de radiación"
+      ],
+      "checksum": "sha256:vfx-atlas-v2-manifest",
+      "fallbackActive": true
+    }
+  ]
+}

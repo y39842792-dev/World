@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">World Order 2026</string>
+    <string name="app_subtitle">Simulador de Estrategia Global</string>
+    <string name="cd_world_map">Mapamundi geopolítico interactivo de 40 países</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="cd_pause">Pausar simulación</string>
+    <string name="cd_play_1x">Velocidad normal 1x</string>
+    <string name="cd_play_2x">Velocidad rápida 2x</string>
+    <string name="cd_play_4x">Velocidad máxima 4x</string>
+    <string name="cd_global_intervention">Abrir herramientas de intervención global</string>
+    <string name="cd_game_menu">Abrir menú de partida y modo de juego</string>
+    <string name="cd_zoom_in">Acercar mapa</string>
+    <string name="cd_zoom_out">Alejar mapa</string>
+    <string name="cd_recenter_map">Centrar mapa mundial</string>
+    <string name="cd_news_ticker">Abrir bitácora de noticias globales</string>
+    <string name="cd_hero_globe">Globo terrestre nocturno con rutas geopolíticas</string>
+    <string name="action_continue_save">Continuar partida</string>
+    <string name="action_global_director">Director Global</string>
+    <string name="action_choose_nation">Elegir Nación</string>
+    <string name="action_start_simulation">Iniciar Simulación 2026</string>
+    <string name="action_new_game">Nueva Partida 2026</string>
+    <string name="label_global_gdp">PIB MUNDIAL</string>
+    <string name="label_global_temp">CLIMA</string>
+    <string name="label_autosave_active">Autoguardado local activo</string>
+</resources>

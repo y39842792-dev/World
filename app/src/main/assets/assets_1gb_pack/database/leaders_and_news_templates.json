@@ -1,0 +1,19 @@
+{
+  "totalCombinableTemplates": 10800,
+  "leadersFirstNames": [
+    "Alejandro", "Elena", "Marcus", "Sofia", "Kenji", "Amara", "Viktor", "Nadia",
+    "Carlos", "Mei", "Henrik", "Fatima", "Lucas", "Priya", "Daniel", "Amina"
+  ],
+  "leadersLastNames": [
+    "Morales", "Vance", "Petrov", "Tanaka", "Al-Mansoor", "Okafor", "Lindqvist",
+    "Silva", "Chen", "Rousseau", "Kowalski", "Singh", "Hernández", "Haddad", "Park"
+  ],
+  "newsTemplates": {
+    "BORDER_CLOSE": "{flag} {name} cierra puertos y aeropuertos para frenar la expansión de {detail}.",
+    "EXTINCTION": "EXTINCIÓN: {name} cae a 0 habitantes. Ahora es Zona Despoblada de {name}.",
+    "COLONIZATION": "{flag} {name} envía expedición para repoblar la zona extinta de {detail}.",
+    "FAMINE": "HAMBRUNA: Cosechas colapsan en {name} por clima extremo ({detail}).",
+    "REVOLUTION": "REVOLUCIÓN: Disturbios y caída de estabilidad provocan cambio de gobierno en {name}.",
+    "SPACE_EVAC": "ÉXODO ESPACIAL: {flag} {name} evacúa población mediante su Programa Espacial."
+  }
+}

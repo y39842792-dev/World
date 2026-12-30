@@ -1,0 +1,20 @@
+{
+  "sampleRateHz": 48000,
+  "bitDepth": 24,
+  "musicStates": {
+    "PAZ": { "track": "ambient_horizon_calm.flac", "bpm": 68, "mood": "Armónico orbital" },
+    "TENSION": { "track": "diplomatic_pulse.flac", "bpm": 92, "mood": "Suspenso táctico" },
+    "GUERRA_MUNDIAL": { "track": "red_defcon_drums.flac", "bpm": 128, "mood": "Percusión épica de alerta" },
+    "EXTINCION": { "track": "ash_requiem.flac", "bpm": 52, "mood": "Desolación y silencio cósmico" }
+  },
+  "positionalSfx": [
+    "city_hum_zoom",
+    "air_raid_siren",
+    "nuclear_blast",
+    "arctic_wind_howl",
+    "meteor_sonic_boom",
+    "emergency_broadcast",
+    "biohazard_alarm",
+    "solar_grid_shutdown"
+  ]
+}
